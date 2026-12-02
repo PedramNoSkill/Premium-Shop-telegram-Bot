@@ -1,0 +1,8 @@
+python-telegram-bot[job-queue]
+python-dotenv
+httpx
+jdatetime
+tonutils
+ton-core
+pytoniq-core
+telethon

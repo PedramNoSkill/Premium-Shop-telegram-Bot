@@ -1,0 +1,8 @@
+# Local configuration and runtime state
+.env
+*.session
+*.session-journal
+__pycache__/
+hidden_gift_queue/
+hidden_gift_results/
+*.json
